@@ -1,0 +1,17 @@
+fastapi
+uvicorn
+pydantic
+aiohttp
+websockets
+PyJWT
+passlib[bcrypt]
+async-timeout
+colorama
+reportlab
+python-dotenv
+pyotp
+qrcode[pil]
+cryptography
+pyotp
+qrcode[pil]
+cryptography
